@@ -2,150 +2,299 @@
 <html lang="fr">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/style.css">
-        <link rel="icon" type="image/png" href="../assets/images/loogoexp.png">
-    <title>PlombExpress - Contact</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Demande de Devis — Plomb'Express</title>
+  <meta name="description" content="Contactez Plomb'Express pour un dépannage plomberie, une réparation de fuite ou une installation sanitaire. Formulaire de devis rapide, téléphone et WhatsApp.">
+  <meta name="theme-color" content="#0B2239">
 
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Contact &amp; Devis — Plomb'Express">
+  <meta property="og:description" content="Décrivez votre besoin en plomberie et recevez une réponse claire rapidement.">
+  <meta property="og:image" content="../assets/images/plombier.png">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="apple-touch-icon" href="../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <script>document.documentElement.classList.add('js-ready');</script>
 </head>
 
-<body>
+<body id="top">
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
 
-    <header>
-        <div class="container">
-            <div class="logo">
-                <img src="../assets/images/logo.png" alt="logo de pomper">
-                <h2>Plomb'<span>Express</span></h2>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo" aria-label="Plomb'Express - Accueil">
+        <img src="../assets/images/logo.png" alt="Logo Plomb'Express" width="40" height="40">
+        <span class="brand-logo__text">Plomb'<span>Express</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="../index.html" class="nav-link">Accueil</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true" data-dropdown-trigger>
+            Services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a href="#contact-form" class="nav-dropdown__item" role="menuitem" data-select-service="Dépannage plomberie">Dépannage plomberie</a>
+            <a href="#contact-form" class="nav-dropdown__item" role="menuitem" data-select-service="Réparation des fuites d'eau">Réparation des fuites d'eau</a>
+            <a href="#contact-form" class="nav-dropdown__item" role="menuitem" data-select-service="Installation sanitaire">Installation sanitaire</a>
+            <a href="#contact-form" class="nav-dropdown__item" role="menuitem" data-select-service="Débouchage des canalisations">Débouchage des canalisations</a>
+            <a href="#contact-form" class="nav-dropdown__item" role="menuitem" data-select-service="Installation de chauffe-eau">Installation de chauffe-eau</a>
+            <a href="#contact-form" class="nav-dropdown__item" role="menuitem" data-select-service="Rénovation de salle de bain">Rénovation de salle de bain</a>
+            <a href="#contact-form" class="nav-dropdown__item" role="menuitem" data-select-service="Installation de robinetterie">Installation de robinetterie</a>
+            <a href="#contact-form" class="nav-dropdown__item" role="menuitem" data-select-service="Recherche et réparation des infiltrations">Recherche d'infiltrations</a>
+            <div class="nav-dropdown__footer">
+              <a href="services.html" class="nav-dropdown__item" role="menuitem"><strong>Voir tous les services</strong><span aria-hidden="true">&rarr;</span></a>
             </div>
-            <nav>
-                 <input type="checkbox" id="menu">
-                <label for="menu" class="burger-menu">
-                    <i class="fa-solid fa-bars"></i>
-                </label>
-                <a href="../index.html" class="active">Accueil</a>
-                <a href="../pages/services.html">Services</a>
-                <a href="../pages/apropos.html">À propos</a>
-                <a href="../pages/contact.html">Contact</a>
-            </nav>
-            <a href="../pages/contact.html" class="boutonorange">Demander un devis</a>
+          </div>
         </div>
-    </header>
-    <main>
-        <div class="notre-metier">
-            
-                <h5> CONTACTEZ-NOUS</h5>
-                <h1 class="lmochkil">Parlons de votre projet</h1>
-                <p>Une fuite, une panne de chauffe-eau,
-                    une installation à prévoir ?
-                    Notre équipe répond à toutes vos questions
-                    et vous propose un devis gratuit sous 24h.
-                </p>
-        </div><div class="allcontact"> <div class="part2deform"><section class="form">
-            <div class="divtext">
-                <h3 class="lepluss">Envoyez-nous un message</h3>
-            <p>Remplissez le formulaire ci-dessous et nous reviendrons vers vous rapidement.</p></div>
-            <form action="">
-                <div class="noompre">
-                    <div><label for="prenom">Prénom</label>
-                <input type="text" required placeholder="Votre prénom"></div>
-               <div> <label for="nom" >Nom</label>
-                <input type="text" required  placeholder="Votre nom"></div>
-                </div>
-                <label for="adresseemail">Adresse e-mail</label>
-                <input type="email" required placeholder="exemple@email.com">
-                <label for="Téléphone">Téléphone</label>
-                <input type="tel" required placeholder="06 00 00 00 00">
-                <label for="Votre-message">Votre message</label>
-                <textarea id="Votre-message" name="description" rows="30" cols="60" required placeholder="Décrivez votre besoin, le type de panne ou d'installation souhaitée…"></textarea>
-                <button class="boutonorange">Envoyer le message</button>
-            </form>
-        </section>
-        <section class="certe-contact">
-            <h1>Nos coordonnées</h1>
-            <div>
-                <div class="titre-contact">
-                    <i class="fa-solid fa-location-arrow"></i>
-                    <h3>Adresse</h3>
-                </div>
-                <p>12 rue des Artisans
-                    75011 Paris</p>
-                   <div class="titre-contact"> <i class="fa-solid fa-phone-volume"></i>
-                    <h3>Contact</h3></div>
-                </div>
-                <p>01 23 45 67 89 <br>
-                    <span>Urgences 24h/24 : 06 12 34 56 78</span>
-                </p>
 
-                <div class="titre-contact"><i class="fa-solid fa-envelope"></i>
-                <h3>Email</h3></div>
-                <p>contact@plombexpress.fr</p>
+        <a href="../index.html#galerie" class="nav-link">Réalisations</a>
+        <a href="../index.html#faq" class="nav-link">FAQ</a>
+        <a href="apropos.html" class="nav-link">À propos</a>
+        <a href="contact.html" class="nav-link is-active" aria-current="page">Contact</a>
+      </nav>
 
-                <div class="titre-contact"><i class="fa-solid fa-clock"></i>
-                <h3>Horaires</h3></div>
-                <p>Lun – Ven : 8h00 – 19h00 <br>
-                    Sam : 9h00 – 17h00
-                </p>
+      <div class="header-actions">
+        <a href="tel:+33400000000" class="header-phone" data-phone-link>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>04 00 00 00 00</span>
+        </a>
+        <a href="#contact-form" class="btn btn--primary btn--sm">Demander un devis</a>
+        <button type="button" class="mobile-toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="mobile-drawer" data-mobile-toggle>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden data-mobile-drawer>
+    <div class="mobile-drawer__panel" role="dialog" aria-label="Menu mobile">
+      <ul class="mobile-nav-list">
+        <li><a href="../index.html" class="mobile-nav-link">Accueil</a></li>
+        <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+        <li><a href="../index.html#galerie" class="mobile-nav-link">Réalisations</a></li>
+        <li><a href="../index.html#faq" class="mobile-nav-link">FAQ</a></li>
+        <li><a href="apropos.html" class="mobile-nav-link">À propos</a></li>
+        <li><a href="contact.html" class="mobile-nav-link is-active">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer__actions">
+        <a href="tel:+33400000000" class="btn btn--outline btn--block" data-phone-link>Appeler : 04 00 00 00 00</a>
+        <a href="#contact-form" class="btn btn--primary btn--block">Demander un devis</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container reveal">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="../index.html">Accueil</a>
+          <span aria-hidden="true">/</span>
+          <span>Contact</span>
+        </nav>
+        <h1 class="page-hero__title">Parlons de votre besoin en plomberie</h1>
+        <p class="page-hero__lead">
+          Une fuite, une panne de chauffe-eau ou une installation à planifier ? Décrivez votre
+          situation ci-dessous ou joignez-nous directement.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container contact-grid">
+        <div class="contact-card reveal">
+          <h2 class="contact-card__title">Envoyez-nous un message</h2>
+          <p class="contact-card__subtitle">
+            Tous les champs marqués d'un astérisque (*) sont obligatoires.
+          </p>
+
+          <form id="contact-form" data-contact-form novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="contact-name">Nom complet <span>*</span></label>
+                <input type="text" id="contact-name" name="name" class="form-control" placeholder="Ex. Nadia Benali" autocomplete="name" required>
+                <span class="form-error" id="error-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-phone">Téléphone <span>*</span></label>
+                <input type="tel" id="contact-phone" name="phone" class="form-control" placeholder="Ex. 06 12 34 56 78" autocomplete="tel" required>
+                <span class="form-error" id="error-phone" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-email">Adresse e-mail <span>*</span></label>
+                <input type="email" id="contact-email" name="email" class="form-control" placeholder="exemple@domaine.fr" autocomplete="email" required>
+                <span class="form-error" id="error-email" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-service">Type de service <span>*</span></label>
+                <select id="contact-service" name="service" class="form-control" data-service-select required>
+                  <option value="">-- Choisissez un service --</option>
+                  <option value="Dépannage plomberie">Dépannage plomberie</option>
+                  <option value="Réparation des fuites d'eau">Réparation des fuites d'eau</option>
+                  <option value="Installation sanitaire">Installation sanitaire</option>
+                  <option value="Débouchage des canalisations">Débouchage des canalisations</option>
+                  <option value="Installation de chauffe-eau">Installation de chauffe-eau</option>
+                  <option value="Rénovation de salle de bain">Rénovation de salle de bain</option>
+                  <option value="Installation de robinetterie">Installation de robinetterie</option>
+                  <option value="Recherche et réparation des infiltrations">Recherche et réparation des infiltrations</option>
+                  <option value="Autre demande">Autre demande</option>
+                </select>
+                <span class="form-error" id="error-service" role="alert"></span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label class="form-label" for="contact-message">Description du problème <span>*</span></label>
+                <textarea id="contact-message" name="message" class="form-control" maxlength="1000" placeholder="Décrivez votre besoin, le type de panne ou d'installation souhaitée..." required></textarea>
+                <div class="form-meta">
+                  <span class="form-error" id="error-message" role="alert"></span>
+                  <span class="form-counter" data-char-counter>0 / 1000</span>
+                </div>
+              </div>
+
+              <div class="form-group form-group--full">
+                <button type="submit" class="btn btn--primary btn--block">
+                  Envoyer le message
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </button>
+              </div>
             </div>
 
-        </section>
-       </div>
-    </main>
- <footer>
-        <div class="container999">
-            <div class="footer-contenu">
-                <div class="footer-entreprise">
-                  <img src="../assets/images/logo.png" alt="logodefooterr">
-                    <h2>Plomb<span>Express</span></h2>
-                    <p>
-                        Votre partenaire plomberie pour un quotidien serein.
-                        Des artisans de proximité, un travail soigné
-                        et des engagements tenus.
-                    </p>
-                    <i class="fa-brands fa-facebook"></i>
-<i class="fa-brands fa-instagram"></i>
-<i class="fa-brands fa-linkedin"></i>
-                </div>
-                <div class="footer-liens">
-                    <h3>lien utilise</h3>
-                    <a href="../index.html">Accueil</a>
-                    <a href="../pages/services.html">Services</a>
-                    <a href="../pages/apropos.html">À propos</a>
-                    <a href="../pages/contact.html">Contact</a>
-                </div>
-                <div class="footer-services">
-                    <h3>Nos services</h3>
-                    <a href="../pages/services.html">Dépannage plomberie</a>
-                    <a href="../pages/services.html">Installation sanitaire</a>
-                    <a href="../pages/services.html">Réparation de fuites</a>
-                </div>
-                <div class="footer-contact">
-                    <h3>Contactez-nous</h3>
-                    <div class="lakher">
-                        
-                        <i class="fa-solid fa-phone-volume"></i>
-                        <p>Téléphone : 04 00 00 00 00</p>
-                    </div>
-                    <div class="lakher">
-                        
-                        <i class="fa-solid fa-envelope"></i>
-                        <p>Email : bonjour@plombexpress.example</p>
-                    </div>
-                    <div class="lakher">
-                        <i class="fa-solid fa-location-arrow"></i>
-                        <p>Adresse : 12 rue des Artisans, Lyon, France</p>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bas">
-                <p>2026 Plomb'Express. Tous droits réservés.</p>
-                <p>Mentions légales - Confidentialité</p>
-            </div>
+            <div class="form-feedback" id="form-feedback" aria-live="polite"></div>
+          </form>
         </div>
-    </footer>
+
+        <aside class="info-card reveal">
+          <h3>Nos coordonnées</h3>
+          <p class="info-card__lead">
+            Coordonnées d'exemple issues du projet — à remplacer par les informations réelles de
+            l'entreprise avant mise en ligne.
+          </p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <div class="info-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div>
+                <strong>Téléphone</strong>
+                <p><a href="tel:+33400000000" data-phone-link>04 00 00 00 00</a></p>
+                <span class="info-placeholder-tag">Numéro à compléter</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              <div>
+                <strong>E-mail</strong>
+                <p><a href="mailto:bonjour@plombexpress.example">bonjour@plombexpress.example</a></p>
+                <span class="info-placeholder-tag">E-mail à compléter</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div>
+                <strong>Adresse</strong>
+                <p>12 rue des Artisans, Lyon, France</p>
+                <span class="info-placeholder-tag">Adresse réelle à compléter</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+              <div>
+                <strong>Horaires</strong>
+                <p>À compléter selon les disponibilités de l'entreprise</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-card__cta">
+            <a href="tel:+33400000000" class="btn btn--ghost-light btn--block" data-phone-link>Appeler maintenant</a>
+            <a href="https://wa.me/33600000000" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--block" data-whatsapp-link data-whatsapp-topic="une demande de contact Plomb'Express">Discuter sur WhatsApp</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand-logo" aria-label="Plomb'Express - Accueil">
+            <img src="../assets/images/logo.png" alt="Logo Plomb'Express" width="40" height="40">
+            <span class="brand-logo__text">Plomb'<span>Express</span></span>
+          </a>
+          <p>Votre partenaire plomberie pour des interventions rapides, un travail professionnel et des devis transparents.</p>
+          <div class="social-links" aria-label="Réseaux sociaux">
+            <a href="#contact-form" class="social-link" aria-label="Facebook Plomb'Express (lien à configurer)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#contact-form" class="social-link" aria-label="Instagram Plomb'Express (lien à configurer)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#contact-form" class="social-link" aria-label="LinkedIn Plomb'Express (lien à configurer)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="../index.html#galerie">Réalisations</a></li>
+            <li><a href="../index.html#faq">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Nos services</h3>
+          <ul class="footer-links">
+            <li><a href="#contact-form" data-select-service="Dépannage plomberie">Dépannage plomberie</a></li>
+            <li><a href="#contact-form" data-select-service="Réparation des fuites d'eau">Réparation des fuites d'eau</a></li>
+            <li><a href="#contact-form" data-select-service="Installation sanitaire">Installation sanitaire</a></li>
+            <li><a href="#contact-form" data-select-service="Débouchage des canalisations">Débouchage canalisations</a></li>
+            <li><a href="#contact-form" data-select-service="Installation de chauffe-eau">Installation chauffe-eau</a></li>
+            <li><a href="#contact-form" data-select-service="Rénovation de salle de bain">Rénovation salle de bain</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Coordonnées</h3>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+33400000000" data-phone-link>04 00 00 00 00 (à compléter)</a></div>
+            <div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:bonjour@plombexpress.example">bonjour@plombexpress.example</a></div>
+            <div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>12 rue des Artisans, Lyon (adresse à compléter)</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Plomb'Express. Tous droits réservés.</p>
+        <div class="footer-legal">
+          <a href="apropos.html">Présentation</a>
+          <a href="contact.html">Mentions légales (à compléter)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <a href="https://wa.me/33600000000" target="_blank" rel="noopener noreferrer" class="fab fab--whatsapp" aria-label="Contacter Plomb'Express sur WhatsApp" data-whatsapp-link data-whatsapp-topic="une demande de devis Plomb'Express">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <button type="button" class="fab fab--top" aria-label="Retour en haut de la page" data-back-to-top>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+  </div>
+
+  <script src="../js/main.js" defer></script>
 </body>
-
 
 </html>
