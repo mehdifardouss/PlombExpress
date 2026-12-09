@@ -4,9 +4,9 @@ Site vitrine professionnel multi-pages en **HTML5, CSS3 et JavaScript Vanilla** 
 
 ## Structure du projet
 
-- `index.html` : Page d'accueil complète (Hero, 8 services avec filtre, Pourquoi nous choisir, Comment ça marche en 5 étapes, Galerie avec lightbox, Emplacements témoignages, FAQ accordéon, Contact & Footer).
+- `index.html` : Page d'accueil (Hero, 8 prestations, engagements, appel à l'action et footer).
 - `pages/services.html` : Présentation détaillée des 8 services avec filtrage par catégorie et liens de devis pré-remplis.
-- `pages/apropos.html` : Présentation de l'entreprise, de la méthode de travail et des engagements qualité.
+- `pages/apropos.html` : Présentation responsive de l'entreprise, de la méthode de travail et des engagements qualité.
 - `pages/contact.html` : Formulaire de devis interactif avec validation Regex et coordonnées de l'entreprise.
 - `css/style.css` : Design system complet avec variables CSS (`:root`), responsive multi-écrans et animations au défilement.
 - `js/main.js` : Menu mobile, header sticky, filtre services, sélection dynamique du service, accordéon FAQ, lightbox galerie, validation de formulaire (Regex), liens WhatsApp pré-remplis et bouton retour en haut.

@@ -14,77 +14,109 @@
 <body id="top">
   <a href="#main-content" class="skip-link">Aller au contenu principal</a>
 
-  <!-- Header -->
   <header class="site-header" data-header>
     <div class="container header-inner">
-      <a href="index.html" class="brand-logo" aria-label="Plomb'Express - Retour à l'accueil">
+      <a href="index.html" class="brand-logo" aria-label="Plomb'Express - Accueil">
         <img src="assets/images/logo.png" alt="Logo Plomb'Express" width="40" height="40">
         <span class="brand-logo__text">Plomb'<span>Express</span></span>
       </a>
 
       <nav class="main-nav" aria-label="Navigation principale">
         <a href="index.html" class="nav-link is-active" aria-current="page">Accueil</a>
-
         <div class="nav-dropdown" data-dropdown>
           <button type="button" class="nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true" data-dropdown-trigger>
             Services
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="m6 9 6 6 6-6"/>
-            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="nav-dropdown__menu" role="menu">
-            <a href="#services" class="nav-dropdown__item" role="menuitem" data-select-service="Dépannage plomberie">Dépannage plomberie</a>
-            <a href="#services" class="nav-dropdown__item" role="menuitem" data-select-service="Réparation des fuites d'eau">Réparation des fuites d'eau</a>
-            <a href="#services" class="nav-dropdown__item" role="menuitem" data-select-service="Installation sanitaire">Installation sanitaire</a>
-            <a href="#services" class="nav-dropdown__item" role="menuitem" data-select-service="Débouchage des canalisations">Débouchage des canalisations</a>
-            <a href="#services" class="nav-dropdown__item" role="menuitem" data-select-service="Installation de chauffe-eau">Installation de chauffe-eau</a>
-            <a href="#services" class="nav-dropdown__item" role="menuitem" data-select-service="Rénovation de salle de bain">Rénovation de salle de bain</a>
-            <a href="#services" class="nav-dropdown__item" role="menuitem" data-select-service="Installation de robinetterie">Installation de robinetterie</a>
-            <a href="#services" class="nav-dropdown__item" role="menuitem" data-select-service="Recherche et réparation des infiltrations">Recherche d'infiltrations</a>
-            <div class="nav-dropdown__footer">
-              <a href="pages/services.html" class="nav-dropdown__item" role="menuitem">
-                <strong>Voir tous les services</strong>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-            <nav>
-                <a href="index.html" class="active">Accueil</a>
-                <a href="html/services.html">Services</a>
-                <a href="html/apropos.html">À propos</a>
-                <a href="html/contact.html">Contact</a>
-            </nav>
-            <a href="html/contact.html" class="boutonorange">Demander un devis</a>
+            <a href="pages/services.html" class="nav-dropdown__item" role="menuitem">Tous les services</a>
+            <a href="#services" class="nav-dropdown__item" role="menuitem">Nos prestations</a>
+          </div>
         </div>
-    </header>
-    <main>
-        <section class="accueil">
-            <div class="part1">
-                <div class="slide11">
-                    <p class="petittexte1">Votre artisan à Lyon et alentours</p>
-                    <h1>Un plombier de <br>confiance près de <br> chez vous</h1>
-                    <p class="petittexte2">
-                        Chez Plomb'Express, nous prenons soin de votre confort.
-                        Dépannage,<br> installation ou fuite : nos artisans vous
-                        accompagnent avec réactivité,<br> transparence et un
-                        travail soigné.
-                    </p>
-                    <div class="boutons">
-                        <a href="html/contact.html" class="boutonorange">Demander un devis ➜</a>
-                        <a href="html/services.html" class="boutonblanc1">Nos services</a>
-                    </div>
-                </div>
-                <span class="service-card__tag">Urgence</span>
-              </div>
+        <a href="pages/apropos.html" class="nav-link">À propos</a>
+        <a href="pages/contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="pages/contact.html" class="btn btn--primary btn--sm">Demander un devis</a>
+        <button type="button" class="mobile-toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="mobile-drawer" data-mobile-toggle>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden data-mobile-drawer>
+    <div class="mobile-drawer__panel" role="dialog" aria-label="Menu mobile">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link is-active">Accueil</a></li>
+        <li><a href="pages/services.html" class="mobile-nav-link">Services</a></li>
+        <li><a href="pages/apropos.html" class="mobile-nav-link">À propos</a></li>
+        <li><a href="pages/contact.html" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer__actions">
+        <a href="pages/contact.html" class="btn btn--primary btn--block">Demander un devis</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <p class="hero-badge"><span class="hero-badge__dot"></span>Votre artisan à Lyon et alentours</p>
+          <h1 class="hero-title">Un plombier de <span>confiance près de chez vous</span></h1>
+          <p class="hero-lead">
+            Chez Plomb'Express, nous prenons soin de votre confort. Dépannage, installation ou fuite :
+            nos artisans vous accompagnent avec réactivité, transparence et un travail soigné.
+          </p>
+          <div class="hero-actions">
+            <a href="pages/contact.html" class="btn btn--primary">Demander un devis</a>
+            <a href="#services" class="btn btn--outline">Découvrir nos services</a>
+          </div>
+          <div class="hero-highlight">
+            <span class="hero-highlight__icon" aria-hidden="true">7j/7</span>
+            <div><strong>À votre écoute</strong><span>Des solutions adaptées à votre besoin</span></div>
+          </div>
+        </div>
+        <div class="hero-media reveal">
+          <div class="hero-image-frame">
+            <picture>
+              <source srcset="assets/images/optimized/plombier.webp" type="image/webp">
+              <img src="assets/images/plombier.jpg" alt="Artisan plombier en intervention" width="702" height="557">
+            </picture>
+          </div>
+          <div class="hero-floating-card">
+            <span class="hero-floating-card__icon" aria-hidden="true">✓</span>
+            <div><strong>Un travail soigné</strong><p>Conseils clairs et finitions propres</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Nos savoir-faire</span>
+          <h2 class="section-title">Des solutions pour chaque besoin</h2>
+          <p class="section-subtitle">De l'urgence au projet de rénovation, découvrez nos prestations de plomberie.</p>
+        </div>
+        <div class="services-grid services-grid--3">
+          <article class="service-card reveal" data-category="urgence">
+            <div>
+              <div class="service-card__top"><div class="service-card__icon" aria-hidden="true">!</div><span class="service-card__tag">Urgence</span></div>
               <h3 class="service-card__title">Réparation des fuites d'eau</h3>
-              <p class="service-card__desc">
-                Localisation précise et réparation de fuites sur tuyauterie cuivre, PER, multicouche,
-                joints ou siphons pour limiter les dégâts.
-              </p>
+              <p class="service-card__desc">Localisation précise et réparation de fuites sur tuyauterie cuivre, PER, multicouche, joints ou siphons pour limiter les dégâts.</p>
             </div>
-            <button type="button" class="service-card__link" data-request-quote="Réparation des fuites d'eau">
-              Demander un devis
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </button>
+            <a class="service-card__link" href="pages/contact.html?service=R%C3%A9paration%20des%20fuites%20d'eau">Demander un devis <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="service-card reveal" data-category="urgence">
+            <div>
+              <div class="service-card__top"><div class="service-card__icon" aria-hidden="true">+</div><span class="service-card__tag">Dépannage</span></div>
+              <h3 class="service-card__title">Dépannage plomberie</h3>
+              <p class="service-card__desc">Prise en charge des pannes courantes et remise en service de vos équipements de plomberie.</p>
+            </div>
+            <a class="service-card__link" href="pages/contact.html?service=D%C3%A9pannage%20plomberie">Demander un devis <span aria-hidden="true">&rarr;</span></a>
           </article>
 
           <!-- 3 -->
@@ -108,10 +140,10 @@
                 raccordements étanches et finitions soignées.
               </p>
             </div>
-            <button type="button" class="service-card__link" data-request-quote="Installation sanitaire">
+            <a class="service-card__link" href="pages/contact.html?service=Installation%20sanitaire" data-request-quote="Installation sanitaire">
               Demander un devis
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </button>
+            </a>
           </article>
 
           <!-- 4 -->
@@ -134,10 +166,10 @@
                 adapté pour rétablir un écoulement fluide.
               </p>
             </div>
-            <button type="button" class="service-card__link" data-request-quote="Débouchage des canalisations">
+            <a class="service-card__link" href="pages/contact.html?service=D%C3%A9bouchage%20des%20canalisations" data-request-quote="Débouchage des canalisations">
               Demander un devis
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </button>
+            </a>
           </article>
 
           <!-- 5 -->
@@ -157,10 +189,10 @@
                 groupe de sécurité et mise en service contrôlée.
               </p>
             </div>
-            <button type="button" class="service-card__link" data-request-quote="Installation de chauffe-eau">
+            <a class="service-card__link" href="pages/contact.html?service=Installation%20de%20chauffe-eau" data-request-quote="Installation de chauffe-eau">
               Demander un devis
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </button>
+            </a>
           </article>
 
           <!-- 6 -->
@@ -182,10 +214,10 @@
                 adaptés à votre espace et à vos usages.
               </p>
             </div>
-            <button type="button" class="service-card__link" data-request-quote="Rénovation de salle de bain">
+            <a class="service-card__link" href="pages/contact.html?service=R%C3%A9novation%20de%20salle%20de%20bain" data-request-quote="Rénovation de salle de bain">
               Demander un devis
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </button>
+            </a>
           </article>
 
           <!-- 7 -->
@@ -208,10 +240,10 @@
                 robinets de cuisine ou d'extérieur.
               </p>
             </div>
-            <button type="button" class="service-card__link" data-request-quote="Installation de robinetterie">
+            <a class="service-card__link" href="pages/contact.html?service=Installation%20de%20robinetterie" data-request-quote="Installation de robinetterie">
               Demander un devis
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </button>
+            </a>
           </article>
 
           <!-- 8 -->
@@ -233,270 +265,57 @@
                 traiter l'origine de l'infiltration.
               </p>
             </div>
-            <button type="button" class="service-card__link" data-request-quote="Recherche et réparation des infiltrations">
+            <a class="service-card__link" href="pages/contact.html?service=Recherche%20et%20r%C3%A9paration%20des%20infiltrations" data-request-quote="Recherche et réparation des infiltrations">
               Demander un devis
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </button>
+            </a>
           </article>
         </div>
 
         <div class="section-cta-center reveal">
           <a href="pages/services.html" class="btn btn--outline">Découvrir le détail des prestations &rarr;</a>
-          <a href="#contact" class="btn btn--primary">Demander un devis personnalisé</a>
+          <a href="pages/contact.html" class="btn btn--primary">Demander un devis personnalisé</a>
         </div>
       </div>
     </section>
 
-    <!-- 4. Section Pourquoi nous choisir -->
     <section class="section section--alt" id="pourquoi">
-      <div class="container why-grid">
-        <div class="why-media reveal">
-          <picture>
-            <source srcset="assets/images/optimized/robinet.webp" type="image/webp">
-            <img src="assets/images/robinet.png" alt="Robinetterie chromée et vasque installées avec soin par Plomb'Express" width="702" height="617" loading="lazy">
-          </picture>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Pourquoi nous choisir</span>
+          <h2 class="section-title">Un service rigoureux, clair et orienté client</h2>
+          <p class="section-subtitle">Réactivité, clarté des échanges et qualité d'exécution sont au cœur de chaque intervention.</p>
         </div>
-
-        <div class="reveal">
-          <div class="section-header section-header--left">
-            <span class="section-eyebrow">Pourquoi nous choisir</span>
-            <h2 class="section-title">Un service rigoureux, clair et orienté client</h2>
-            <p class="section-subtitle">
-              Votre logement mérite une intervention sérieuse. Nous plaçons la réactivité, la clarté
-              des échanges et la qualité d'exécution au cœur de chaque prestation.
-            </p>
+        <div class="services-grid services-grid--3">
+          <article class="service-card">
+            <h3 class="service-card__title">Intervention réactive</h3>
+            <p class="service-card__desc">Une organisation adaptée pour traiter vos urgences et limiter les désagréments.</p>
+          </article>
+          <article class="service-card">
+            <h3 class="service-card__title">Travail professionnel</h3>
+            <p class="service-card__desc">Des gestes techniques maîtrisés et un chantier laissé propre après intervention.</p>
+          </article>
+          <article class="service-card">
+            <h3 class="service-card__title">Devis transparent</h3>
+            <p class="service-card__desc">Des explications claires et un prix annoncé avant le début des travaux.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Un projet ou une urgence plomberie ?</h2>
+            <p>Contactez Plomb'Express pour échanger sur votre besoin et demander un devis.</p>
           </div>
-
-          <div class="pillars-list">
-            <div class="pillar-card">
-              <div class="pillar-card__head">
-                <div class="pillar-card__icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-                  </svg>
-                </div>
-                <h3>Intervention rapide</h3>
-              </div>
-              <p>Organisation réactive pour traiter vos urgences sanitaires et limiter les désagréments.</p>
-            </div>
-
-            <div class="pillar-card">
-              <div class="pillar-card__head">
-                <div class="pillar-card__icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                  </svg>
-                </div>
-                <h3>Travail professionnel</h3>
-              </div>
-              <p>Gestes techniques maîtrisés, respect des normes de pose et propreté du chantier.</p>
-            </div>
-
-            <div class="pillar-card">
-              <div class="pillar-card__head">
-                <div class="pillar-card__icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
-                  </svg>
-                </div>
-                <div class="bouton-services">
-                    <a href="html/services.html" class="boutonblanc2">Voir tous nos services ➜</a>
-                </div>
-            </div>
-        </section>
-        <section class="pourquoi">
-            <div class="container3">
-                <img class="robineet" src="assets/images/robinet.png" alt="">
-                <div class="texte-pourquoi">
-                    <div class="pourquoi-partiehaut"></div>
-                    <p class="petit-texte3">POURQUOI NOUS CHOISIR ?</p>
-                    <h2 class="slaak">Un service fiable et de qualité</h2>
-                    <p class="slaaak">
-                        Votre tranquillité mérite un artisan engagé.
-                        Nous faisons de la qualité et de la confiance
-                        nos priorités, à chaque intervention.
-                    </p>
-                    <div class="liste-avantages">
-                        <div class="l9ismalewla">
-                            <div>
-                                <div class="l3onwan"><i class="fa-solid fa-certificate"></i>
-                                    <h3>Expertise</h3>
-                                </div>
-                                <p>Des artisans qualifiés et expérimentés pour un diagnostic précis.</p>
-                            </div>
-                            <div>
-                                <div class="l3onwan"><i class="fa-solid fa-phone-volume"></i>
-                                    <h3>Devis gratuit</h3>
-                                </div>
-                                <p>Un prix clair avant les travaux, sans mauvaise surprise.</p>
-                            </div>
-                        </div>
-                        <div class="l9ismatania">
-                            <div>
-                                <div class="l3onwan"><i class="fa-solid fa-shield-halved"></i>
-                                    <h3>Garantie</h3>
-                                </div>
-                                <p>Des travaux garantis et des équipements sélectionnés pour durer.</p>
-                            </div>
-                            <div>
-                                <div class="l3onwan"> <i class="fa-solid fa-clipboard"></i>
-                                    <h3>Service client</h3>
-                                </div>
-                                <p>Une équipe à votre écoute, du premier appel au suivi de votre intervention.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <div class="container999">
-            <div class="footer-contenu">
-                <div class="footer-entreprise">
-                  <img src="assets/images/logo.png" alt="logodefooterr">
-                    <h2>Plomb<span>Express</span></h2>
-                    <p>
-                        Votre partenaire plomberie pour un quotidien serein.
-                        Des artisans de proximité, un travail soigné
-                        et des engagements tenus.
-                    </p>
-                    <i class="fa-brands fa-facebook"></i>
-<i class="fa-brands fa-instagram"></i>
-<i class="fa-brands fa-linkedin"></i>
-                </div>
-                <div class="footer-liens">
-                    <h3>lien utilise</h3>
-                    <a href="index.html">Accueil</a>
-                    <a href="html/services.html">Services</a>
-                    <a href="html/apropos.html">À propos</a>
-                    <a href="html/contact.html">Contact</a>
-                </div>
-                <div class="footer-services">
-                    <h3>Nos services</h3>
-                    <a href="html/services.html">Dépannage plomberie</a>
-                    <a href="html/services.html">Installation sanitaire</a>
-                    <a href="html/services.html">Réparation de fuites</a>
-                </div>
-
-                <div class="form-group">
-                  <label class="form-label" for="contact-service">Type de service <span>*</span></label>
-                  <select id="contact-service" name="service" class="form-control" data-service-select required>
-                    <option value="">-- Choisissez un service --</option>
-                    <option value="Dépannage plomberie">Dépannage plomberie</option>
-                    <option value="Réparation des fuites d'eau">Réparation des fuites d'eau</option>
-                    <option value="Installation sanitaire">Installation sanitaire</option>
-                    <option value="Débouchage des canalisations">Débouchage des canalisations</option>
-                    <option value="Installation de chauffe-eau">Installation de chauffe-eau</option>
-                    <option value="Rénovation de salle de bain">Rénovation de salle de bain</option>
-                    <option value="Installation de robinetterie">Installation de robinetterie</option>
-                    <option value="Recherche et réparation des infiltrations">Recherche et réparation des infiltrations</option>
-                    <option value="Autre demande">Autre demande</option>
-                  </select>
-                  <span class="form-error" id="error-service" role="alert"></span>
-                </div>
-
-                <div class="form-group form-group--full">
-                  <label class="form-label" for="contact-message">Description du problème ou du projet <span>*</span></label>
-                  <textarea id="contact-message" name="message" class="form-control" maxlength="1000" placeholder="Décrivez votre besoin (localisation de la fuite, équipement concerné, degré d'urgence, disponibilités)..." required></textarea>
-                  <div class="form-meta">
-                    <span class="form-error" id="error-message" role="alert"></span>
-                    <span class="form-counter" data-char-counter>0 / 1000</span>
-                  </div>
-                </div>
-
-                <div class="form-group form-group--full">
-                  <button type="submit" class="btn btn--primary btn--block">
-                    Envoyer ma demande
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <line x1="22" y1="2" x2="11" y2="13"/>
-                      <polygon points="22 2 15 22 11 13 2 9 22 2"/>
-                    </svg>
-                  </button>
-                </div>
-              </div>
-
-              <div class="form-feedback" id="form-feedback" aria-live="polite"></div>
-            </form>
+          <div class="cta-banner__actions">
+            <a href="pages/contact.html" class="btn btn--primary">Nous contacter</a>
           </div>
-
-          <aside class="info-card reveal">
-            <h3>Coordonnées de l'entreprise</h3>
-            <p class="info-card__lead">
-              Informations de démonstration issues du projet — à remplacer par les coordonnées
-              réelles avant mise en production.
-            </p>
-
-            <div class="info-list">
-              <div class="info-item">
-                <div class="info-item__icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                  </svg>
-                </div>
-                <div>
-                  <strong>Téléphone</strong>
-                  <p><a href="tel:+33400000000" data-phone-link>04 00 00 00 00</a></p>
-                  <span class="info-placeholder-tag">Numéro à compléter</span>
-                </div>
-              </div>
-
-              <div class="info-item">
-                <div class="info-item__icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                    <polyline points="22,6 12,13 2,6"/>
-                  </svg>
-                </div>
-                <div>
-                  <strong>E-mail</strong>
-                  <p><a href="mailto:bonjour@plombexpress.example">bonjour@plombexpress.example</a></p>
-                  <span class="info-placeholder-tag">Adresse e-mail à compléter</span>
-                </div>
-              </div>
-
-              <div class="info-item">
-                <div class="info-item__icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                    <circle cx="12" cy="10" r="3"/>
-                  </svg>
-                </div>
-                <div>
-                  <strong>Adresse &amp; Zone</strong>
-                  <p>12 rue des Artisans, Lyon, France</p>
-                  <span class="info-placeholder-tag">Adresse réelle à compléter</span>
-                </div>
-              </div>
-
-              <div class="info-item">
-                <div class="info-item__icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="12" cy="12" r="10"/>
-                    <polyline points="12 6 12 12 16 14"/>
-                  </svg>
-                </div>
-                <div>
-                  <strong>Horaires d'ouverture</strong>
-                  <p>À compléter selon vos créneaux d'intervention</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="info-card__cta">
-              <a href="tel:+33400000000" class="btn btn--ghost-light btn--block" data-phone-link>
-                Appeler directement
-              </a>
-              <a href="https://wa.me/33600000000" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--block" data-whatsapp-link data-whatsapp-topic="une demande de devis plomberie">
-                Écrire sur WhatsApp
-              </a>
-            </div>
-          </aside>
         </div>
       </div>
     </section>
   </main>
-
   <!-- 10. Footer -->
   <footer class="site-footer">
     <div class="container">
@@ -511,13 +330,13 @@
             des devis transparents.
           </p>
           <div class="social-links" aria-label="Réseaux sociaux">
-            <a href="#contact" class="social-link" aria-label="Facebook Plomb'Express (lien à configurer)" title="Lien Facebook à configurer">
+            <a href="pages/contact.html" class="social-link" aria-label="Facebook Plomb'Express (lien à configurer)" title="Lien Facebook à configurer">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
             </a>
-            <a href="#contact" class="social-link" aria-label="Instagram Plomb'Express (lien à configurer)" title="Lien Instagram à configurer">
+            <a href="pages/contact.html" class="social-link" aria-label="Instagram Plomb'Express (lien à configurer)" title="Lien Instagram à configurer">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
             </a>
-            <a href="#contact" class="social-link" aria-label="LinkedIn Plomb'Express (lien à configurer)" title="Lien LinkedIn à configurer">
+            <a href="pages/contact.html" class="social-link" aria-label="LinkedIn Plomb'Express (lien à configurer)" title="Lien LinkedIn à configurer">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
             </a>
           </div>
@@ -529,8 +348,6 @@
             <li><a href="index.html">Accueil</a></li>
             <li><a href="pages/services.html">Services</a></li>
             <li><a href="pages/apropos.html">À propos</a></li>
-            <li><a href="#galerie">Réalisations</a></li>
-            <li><a href="#faq">FAQ</a></li>
             <li><a href="pages/contact.html">Contact</a></li>
           </ul>
         </div>
@@ -538,12 +355,12 @@
         <div class="footer-col">
           <h3>Nos services</h3>
           <ul class="footer-links">
-            <li><a href="#contact" data-select-service="Dépannage plomberie">Dépannage plomberie</a></li>
-            <li><a href="#contact" data-select-service="Réparation des fuites d'eau">Réparation des fuites d'eau</a></li>
-            <li><a href="#contact" data-select-service="Installation sanitaire">Installation sanitaire</a></li>
-            <li><a href="#contact" data-select-service="Débouchage des canalisations">Débouchage canalisations</a></li>
-            <li><a href="#contact" data-select-service="Installation de chauffe-eau">Installation chauffe-eau</a></li>
-            <li><a href="#contact" data-select-service="Rénovation de salle de bain">Rénovation salle de bain</a></li>
+            <li><a href="pages/contact.html?service=D%C3%A9pannage%20plomberie" data-select-service="Dépannage plomberie">Dépannage plomberie</a></li>
+            <li><a href="pages/contact.html?service=R%C3%A9paration%20des%20fuites%20d'eau" data-select-service="Réparation des fuites d'eau">Réparation des fuites d'eau</a></li>
+            <li><a href="pages/contact.html?service=Installation%20sanitaire" data-select-service="Installation sanitaire">Installation sanitaire</a></li>
+            <li><a href="pages/contact.html?service=D%C3%A9bouchage%20des%20canalisations" data-select-service="Débouchage des canalisations">Débouchage canalisations</a></li>
+            <li><a href="pages/contact.html?service=Installation%20de%20chauffe-eau" data-select-service="Installation de chauffe-eau">Installation chauffe-eau</a></li>
+            <li><a href="pages/contact.html?service=R%C3%A9novation%20de%20salle%20de%20bain" data-select-service="Rénovation de salle de bain">Rénovation salle de bain</a></li>
           </ul>
         </div>
 
